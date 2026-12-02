@@ -20,6 +20,13 @@ evaluation than the original.
 Data: 27 recordings from Bodnant over two nights (14–15 Dec 2025), 117 s of
 audio, 526 detected calls. The recordings are not included (see `data/README.md`).
 
+## Acknowledgements
+
+This work was funded as part of an EPSRC Engineering Masterclass research
+placement at the University of York, supervised by Dr Frank Stevens
+(University of York). The recordings come from the Bangor University bat call
+archive.
+
 ## Results
 
 All numbers are on held-out calls. The 95% intervals come from bootstrapping
